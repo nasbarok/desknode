@@ -14,7 +14,17 @@ Six cells: **CPU** · **GPU** · **RAM** · **NETWORK** · **DISK** · **AMBIENT
 
 ![The same DeskNode in its Ambient state, standing on the PC tower, with its sensor board and wires in plain sight](docs/photos/2026-08-30-1818-desknode-ambient-sur-la-tour.jpg)
 
-**About these photos (2026-08-30).** What you see is the **prototype**: bare wiring, a sensor breakout above the screen, **no enclosure**. This first version ships without one, and that is assumed rather than hidden. The screen in the photos speaks **French**; a freshly flashed board starts in **English** (see *Language* below). There is no logo yet: the name above stands in for one.
+**About these photos (2026-08-30).** What you see is the **prototype**: bare wiring, a sensor breakout above the screen, **no enclosure**. That is how the first version was built; a printed case exists since December 2026, see [*The case*](#the-case) below. The screen in the photos speaks **French**; a freshly flashed board starts in **English** (see *Language* below). There is no logo yet: the name above stands in for one.
+
+## The case
+
+![DeskNode in its black and orange 3D-printed case, held by a short articulated arm clamped to the edge of a desk](docs/photos/2026-12-24-1233-desknode-boitier-bras.jpg)
+
+A **3D-printed case**, a short **articulated arm** and a **desk clamp**, designed for this exact board. It is **optional**: DeskNode works without it.
+
+**Files, screw list and assembly steps:** [DeskNode on MakerWorld](https://makerworld.com/en/models/3903662). They are free to download there, under **MakerWorld's Standard Digital File License**, ⛔ not under this repository's licenses.
+
+**About this photo (2026-12-24).** It shows the **first print**. The published files fix three things found while building it, and that updated version has ⛔ not been printed yet.
 
 ## Demo
 
@@ -39,7 +49,7 @@ The board alone is **not a degraded mode**: the firmware knows it has no sensor,
 
 - What to buy, with exact part numbers and dated prices: [docs/bom.md](docs/bom.md)
 - Where to plug the sensors, and how to check that the bus answers: [docs/cablage.md](docs/cablage.md)
-- The enclosure — where its files will live, and why none is required: [docs/boitier.md](docs/boitier.md)
+- The enclosure — optional, printable files on [MakerWorld](https://makerworld.com/en/models/3903662); why none is required: [docs/boitier.md](docs/boitier.md)
 
 ⚠️ `docs/cablage.md` and `docs/boitier.md` are in French for now; `docs/bom.md` is in English.
 
